@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-11-30T08:07:05Z",
+  "generatedAt": "2026-11-30T12:05:27Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -175,7 +175,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
@@ -374,7 +375,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
@@ -634,7 +636,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
@@ -858,7 +861,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
@@ -1545,7 +1549,9 @@
             "internal",
             "external"
           ],
-          "compat": {},
+          "compat": {
+            "0.16.0.dev20261130082533": "tested"
+          },
           "files": [
             {
               "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kirocrew-ide-0.38.9/kirocrew-ide-0.38.9.zip",
@@ -1765,7 +1771,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
@@ -1991,7 +1998,8 @@
             "0.15.0.dev20261126060713": "tested",
             "0.15.0.dev20261127060704": "tested",
             "0.15.0.dev20261128060557": "tested",
-            "0.15.0.dev20261129060612": "tested"
+            "0.15.0.dev20261129060612": "tested",
+            "0.16.0.dev20261130082533": "tested"
           },
           "files": [
             {
