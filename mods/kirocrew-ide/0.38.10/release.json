@@ -1,0 +1,13 @@
+{
+  "tag": "kirocrew-ide-0.38.10",
+  "channel": "stable",
+  "publishedAt": "2026-12-02T05:07:23Z",
+  "files": [
+    {
+      "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kirocrew-ide-0.38.10/kirocrew-ide-0.38.10.zip",
+      "sha256": "eb773c245aa96b972d748b4f4f0fdb4c9e980829ba189f331c441d2f1afa6ed7",
+      "size": 10080024,
+      "name": "kirocrew-ide-0.38.10.zip"
+    }
+  ]
+}
