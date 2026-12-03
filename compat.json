@@ -5751,6 +5751,65 @@
       "run": "forge://public-nightly/0.16.0.dev20261202080449/rows/public-nightly-0.16.0.dev20261202080449.json"
     },
     {
+      "channel": "nightly",
+      "checkedAt": "2026-12-03T12:03:38Z",
+      "edition": "external",
+      "framework": {
+        "floofycrew": "1.3.19",
+        "loader": "ok",
+        "pythonAnchors": {
+          "matched": 16,
+          "missed": [],
+          "total": 16
+        },
+        "shimVersion": "1.3.19",
+        "spaFingerprints": {
+          "matched": 20,
+          "missed": [],
+          "total": 20
+        }
+      },
+      "hostVersion": "0.16.0.dev20261203060906",
+      "mods": {
+        "agent-backend-doctor@0.2.5": {
+          "detail": "active after reload (200); parts ['active', 'active']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "agent-orchestrator@0.2.8": {
+          "detail": "active after reload (200); parts ['active', 'active']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "custom-themes@1.0.6": {
+          "detail": "active after reload (200); parts ['active', 'active', 'active', 'active', 'inactive']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "display-comfort@1.0.4": {
+          "detail": "active after reload (200); parts ['active', 'active', 'active']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "kirocrew-ide@0.38.12": {
+          "detail": "active after reload (200); parts ['active', 'active', 'active', 'inactive']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "os-notify-bridge@1.0.4": {
+          "detail": "active after reload (200); parts ['active', 'active']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        },
+        "settings-demo@1.0.4": {
+          "detail": "active after reload (200); parts ['active', 'active']",
+          "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json",
+          "verdict": "tested"
+        }
+      },
+      "run": "forge://public-nightly/0.16.0.dev20261203060906/rows/public-nightly-0.16.0.dev20261203060906.json"
+    },
+    {
       "channel": "stable",
       "checkedAt": "2026-09-20T22:09:27Z",
       "edition": "external",
@@ -6790,6 +6849,6 @@
       "run": "forge://public-stable/0.14.1/rows/public-stable-0.14.1.json"
     }
   ],
-  "generatedAt": "2026-12-03T07:16:08Z",
+  "generatedAt": "2026-12-03T12:04:40Z",
   "source": "forge"
 }
