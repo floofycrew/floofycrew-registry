@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-03T07:16:08Z",
+  "generatedAt": "2026-12-03T12:05:01Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -183,7 +183,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
@@ -390,7 +391,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
@@ -658,7 +660,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
@@ -890,7 +893,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
@@ -1645,7 +1649,9 @@
             "internal",
             "external"
           ],
-          "compat": {},
+          "compat": {
+            "0.16.0.dev20261203060906": "tested"
+          },
           "files": [
             {
               "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kirocrew-ide-0.38.12/kirocrew-ide-0.38.12.zip",
@@ -1873,7 +1879,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
@@ -2107,7 +2114,8 @@
             "0.15.0rc3": "tested",
             "0.16.0.dev20261130082533": "tested",
             "0.16.0.dev20261201090239": "tested",
-            "0.16.0.dev20261202080449": "tested"
+            "0.16.0.dev20261202080449": "tested",
+            "0.16.0.dev20261203060906": "tested"
           },
           "files": [
             {
