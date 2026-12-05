@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-05T00:05:44Z",
+  "generatedAt": "2026-12-05T02:10:32Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -172,6 +172,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
@@ -382,6 +383,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
@@ -653,6 +655,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
@@ -888,6 +891,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
@@ -1658,6 +1662,7 @@
             "external"
           ],
           "compat": {
+            "0.14.2": "tested",
             "0.16.0.dev20261203060906": "tested",
             "0.16.0.dev20261204080550": "tested",
             "0.16.0.dev20261204171922": "tested"
@@ -1878,6 +1883,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
@@ -2115,6 +2121,7 @@
             "0.14.0rc5": "tested",
             "0.14.0rc6": "tested",
             "0.14.1": "tested",
+            "0.14.2": "tested",
             "0.15.0.dev20261124222145": "tested",
             "0.15.0.dev20261125060654": "tested",
             "0.15.0.dev20261126060713": "tested",
