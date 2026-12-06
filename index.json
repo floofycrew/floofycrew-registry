@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-06T12:04:47Z",
+  "generatedAt": "2026-12-06T18:05:45Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -1696,6 +1696,35 @@
           "channel": "stable",
           "publishedAt": "2026-12-03T07:16:06Z",
           "tag": "kirocrew-ide-0.38.12",
+          "kinds": [
+            "app",
+            "python-hook",
+            "spa",
+            "ui"
+          ]
+        },
+        {
+          "version": "0.38.13",
+          "kirocrew": ">=0.7.0",
+          "editions": [
+            "internal",
+            "external"
+          ],
+          "compat": {},
+          "files": [
+            {
+              "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kirocrew-ide-0.38.13/kirocrew-ide-0.38.13.zip",
+              "sha256": "f349d736b1268b834eacfc06b882d187f762646d8b4e5f6d1060953d78cfd8c6",
+              "size": 10107336,
+              "name": "kirocrew-ide-0.38.13.zip"
+            }
+          ],
+          "dependencies": {
+            "floofycrew": "^1.2"
+          },
+          "channel": "stable",
+          "publishedAt": "2026-12-06T18:05:42Z",
+          "tag": "kirocrew-ide-0.38.13",
           "kinds": [
             "app",
             "python-hook",
