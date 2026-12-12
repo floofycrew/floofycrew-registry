@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-11T12:07:19Z",
+  "generatedAt": "2026-12-12T11:05:43Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -2307,5 +2307,5 @@
       }
     }
   ],
-  "floofycrew": "1.3.19"
+  "floofycrew": "1.3.20"
 }
