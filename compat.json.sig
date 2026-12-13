@@ -2,7 +2,7 @@
   "schema": 1,
   "alg": "ed25519",
   "keyId": "31ddb18e6ffafef2",
-  "signature": "NdZAlj1HTitDSjdS0OJY+JwBkd4SBR6CY8UJs1/jSXN2aG/Lq7LrBsVdW1ql1Mg6u+n87VMcl7HJqvzeoQcbAg==",
-  "signedAt": "2026-12-12T12:07:14Z",
+  "signature": "6puSpedmCLt1hQix/l9NKWJETTQTnas0CDjSo1lp6c4yVyKk7Gf98vyUtiQPLep6HaJkoIxUr9Z6d7EmWgdmAQ==",
+  "signedAt": "2026-12-13T06:16:55Z",
   "canonical": "json-c14n-1"
 }
