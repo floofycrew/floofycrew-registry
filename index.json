@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-18T08:18:46Z",
+  "generatedAt": "2026-12-18T12:02:52Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -215,7 +215,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -454,7 +455,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -754,7 +756,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -1018,7 +1021,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -1835,7 +1839,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -2096,7 +2101,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
@@ -2362,7 +2368,8 @@
             "0.17.0.dev20261216060542": "tested",
             "0.17.0.dev20261217060606": "tested",
             "0.17.0rc1": "tested",
-            "0.17.0rc2": "tested"
+            "0.17.0rc2": "tested",
+            "0.18.0.dev20261218060548": "tested"
           },
           "files": [
             {
