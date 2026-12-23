@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-23T16:20:09Z",
+  "generatedAt": "2026-12-23T16:34:05Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -1081,116 +1081,6 @@
           "kinds": [
             "spa",
             "ui"
-          ]
-        }
-      ],
-      "license": "Apache-2.0",
-      "links": {
-        "source": "https://github.com/floofycrew/FloofyCrew",
-        "docs": "https://github.com/floofycrew/FloofyCrew"
-      }
-    },
-    {
-      "id": "kiro-spec-plan",
-      "name": "Kiro Spec & Plan",
-      "description": "Adds Kiro's built-in modes to the agent list — Spec, Quick Spec, Bug Fix and Plan — the same structured workflows as Kiro IDE, run by the kiro-cli v3 engine (KAS). Needs agent.acp_backend = kas.",
-      "authors": [
-        "Oscar Tseng"
-      ],
-      "tags": [
-        "agent",
-        "kiro",
-        "plan",
-        "spec",
-        "workflow"
-      ],
-      "repo": "https://github.com/floofycrew/FloofyCrew",
-      "versions": [
-        {
-          "version": "0.1.0",
-          "kirocrew": ">=0.7.0 <0.9.0",
-          "editions": [
-            "internal",
-            "external"
-          ],
-          "compat": {
-            "0.11.0.dev20261020164600": "tested",
-            "0.11.0.dev20261022060953": "tested"
-          },
-          "files": [
-            {
-              "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kiro-spec-plan-0.1.0/kiro-spec-plan-0.1.0.zip",
-              "sha256": "05a14ec91fe0016878219361fca7bfdbb07f76d7453730d22fd9e574f34a411c",
-              "size": 12592,
-              "name": "kiro-spec-plan-0.1.0.zip"
-            }
-          ],
-          "dependencies": {
-            "floofycrew": "^1.0"
-          },
-          "channel": "stable",
-          "publishedAt": "2026-10-21T06:20:48Z",
-          "tag": "kiro-spec-plan-0.1.0",
-          "kinds": [
-            "agent",
-            "python-hook",
-            "spa"
-          ]
-        },
-        {
-          "version": "0.2.0",
-          "kirocrew": ">=0.7.0 <0.11.0",
-          "editions": [
-            "internal",
-            "external"
-          ],
-          "compat": {},
-          "files": [
-            {
-              "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kiro-spec-plan-0.2.0/kiro-spec-plan-0.2.0.zip",
-              "sha256": "381974a9986bc6f8d98d71e492303b1633b62ea1004d5774a71f16a8a6054a8a",
-              "size": 21236,
-              "name": "kiro-spec-plan-0.2.0.zip"
-            }
-          ],
-          "dependencies": {
-            "floofycrew": "^1.0"
-          },
-          "channel": "stable",
-          "publishedAt": "2026-10-23T16:00:10Z",
-          "tag": "kiro-spec-plan-0.2.0",
-          "kinds": [
-            "agent",
-            "python-hook",
-            "spa"
-          ]
-        },
-        {
-          "version": "0.2.1",
-          "kirocrew": ">=0.7.0 <0.11.0",
-          "editions": [
-            "internal",
-            "external"
-          ],
-          "compat": {},
-          "files": [
-            {
-              "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kiro-spec-plan-0.2.1/kiro-spec-plan-0.2.1.zip",
-              "sha256": "764f5e9da857fb749fed59a050024d8f2e6597e9e4058b980233af04d8d17349",
-              "size": 25339,
-              "name": "kiro-spec-plan-0.2.1.zip"
-            }
-          ],
-          "dependencies": {
-            "floofycrew": "^1.0"
-          },
-          "channel": "stable",
-          "publishedAt": "2026-10-24T14:59:09Z",
-          "tag": "kiro-spec-plan-0.2.1",
-          "kinds": [
-            "agent",
-            "python-hook",
-            "spa"
           ]
         }
       ],
