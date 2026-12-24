@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "github:floofycrew/floofycrew-registry",
-  "generatedAt": "2026-12-23T16:43:09Z",
+  "generatedAt": "2026-12-24T00:02:50Z",
   "mods": [
     {
       "id": "agent-backend-doctor",
@@ -226,7 +226,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
@@ -476,7 +477,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
@@ -787,7 +789,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
@@ -1062,7 +1065,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
@@ -1810,7 +1814,9 @@
             "internal",
             "external"
           ],
-          "compat": {},
+          "compat": {
+            "0.18.0.dev20261223164756": "tested"
+          },
           "files": [
             {
               "url": "https://github.com/floofycrew/FloofyCrew/releases/download/kirocrew-ide-0.38.14/kirocrew-ide-0.38.14.zip",
@@ -2081,7 +2087,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
@@ -2358,7 +2365,8 @@
             "0.18.0.dev20261219094600": "tested",
             "0.18.0.dev20261220060534": "tested",
             "0.18.0.dev20261221060752": "tested",
-            "0.18.0.dev20261222060616": "tested"
+            "0.18.0.dev20261222060616": "tested",
+            "0.18.0.dev20261223164756": "tested"
           },
           "files": [
             {
